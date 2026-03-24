@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base Linear Gradient (Black on top and middle, transitioning to purple at the bottom) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#000000"
+                android:centerColor="#050110"
+                android:endColor="#1A0B2E"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Bottom Neon Glow for the vibrant blur effect -->
+    <item android:gravity="bottom">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#99BD00FF"
+                android:endColor="@android:color/transparent"
+                android:gradientRadius="80%p"
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="1.0"/>
+        </shape>
+    </item>
+
+</layer-list>

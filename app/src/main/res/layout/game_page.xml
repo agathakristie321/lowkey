@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- Game View -->
+    <com.example.snakewise.GameView
+        android:id="@+id/snakeGameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="250dp"/>
+
+    <!-- Top HUD -->
+    <LinearLayout
+        android:id="@+id/hudContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/pixel_container"
+        android:gravity="center_vertical"
+        android:elevation="20dp">
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="POINTS: 0"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp"/>
+
+        <TextView
+            android:id="@+id/tvRoomCodeInGame"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="CODE: ----"
+            android:textColor="#FFEB3B"
+            android:textSize="14sp"
+            android:fontFamily="monospace"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginHorizontal="10dp"/>
+
+        <TextView
+            android:id="@+id/timerText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="05:00"
+            android:textColor="#00FF00"
+            android:textSize="18sp"
+            android:fontFamily="monospace"
+            android:textStyle="bold"
+            android:layout_marginEnd="15dp"/>
+
+        <TextView
+            android:id="@+id/livesText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❤️ ❤️"
+            android:textColor="#FF0000"
+            android:textSize="14sp"
+            android:layout_marginEnd="8dp"/>
+    </LinearLayout>
+
+    <!-- Live Leaderboard (In-Game) -->
+    <LinearLayout
+        android:id="@+id/liveLeaderboardContainer"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hudContainer"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="10dp"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏆 LIVE RANKINGS"
+            android:textColor="#FFEB3B"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="4dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#44FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvLiveRank"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Loading..."
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:lineSpacingExtra="3dp"/>
+    </LinearLayout>
+
+    <!-- D-Pad Controls -->
+    <RelativeLayout
+        android:id="@+id/dpadContainer"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnUp"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:text="▲"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/pixel_button_blue"
+            android:layout_centerHorizontal="true"
+            android:layout_alignParentTop="true" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLeft"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:text="◀"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/pixel_button_blue"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRight"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:text="▶"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/pixel_button_blue"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDown"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:text="▼"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/pixel_button_blue"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+
+    <!-- Pre-game Countdown Overlay -->
+    <TextView
+        android:id="@+id/tvStartCountdown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="3"
+        android:textColor="#FFFFFF"
+        android:textSize="100sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:visibility="gone"
+        android:elevation="30dp"/>
+
+    <!-- Quiz Overlay -->
+    <LinearLayout
+        android:id="@+id/quizContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/hudContainer"
+        android:background="#E6000000"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true"
+        android:elevation="40dp">
+
+        <TextView
+            android:id="@+id/tvQuizQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="QUIZ QUESTION"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOption1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/pixel_button_blue"
+            android:text="Option 1"
+            android:textColor="#FFFFFF"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOption2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/pixel_button_blue"
+            android:text="Option 2"
+            android:textColor="#FFFFFF"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOption3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/pixel_button_blue"
+            android:text="Option 3"
+            android:textColor="#FFFFFF"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOption4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/pixel_button_blue"
+            android:text="Option 4"
+            android:textColor="#FFFFFF"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <!-- Final Results Overlay -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/leaderboardContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone"
+        android:elevation="100dp">
+
+        <LinearLayout
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/dialog_frame_purple"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏆 FINAL RESULTS 🏆"
+                android:textColor="#FFEB3B"
+                android:textSize="22sp"
+                android:fontFamily="@font/pixel"
+                android:textStyle="bold"
+                android:layout_marginBottom="24dp" />
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:layout_marginBottom="24dp"
+                android:fadeScrollbars="false"
+                android:scrollbarThumbVertical="@android:color/white">
+
+                <TextView
+                    android:id="@+id/rankText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Loading rankings..."
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:fontFamily="monospace"
+                    android:lineSpacingExtra="8dp"
+                    android:gravity="center_horizontal"/>
+            </ScrollView>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnReplay"
+                android:layout_width="200dp"
+                android:layout_height="55dp"
+                android:text="READY"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/pixel_green_hexagon"
+                android:fontFamily="@font/pixel"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnExit"
+                android:layout_width="200dp"
+                android:layout_height="55dp"
+                android:text="EXIT LOBBY"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/pixel_red_hexagon"
+                android:fontFamily="@font/pixel"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</RelativeLayout>

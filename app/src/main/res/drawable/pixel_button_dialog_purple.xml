@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <vector android:width="80dp" android:height="30dp" android:viewportWidth="80" android:viewportHeight="30">
+                    <path android:fillColor="#9C27B0" android:pathData="M5,0 L75,0 L80,15 L75,30 L5,30 L0,15 Z" />
+                </vector>
+            </item>
+            <item android:top="2dp" android:bottom="2dp" android:left="2dp" android:right="2dp">
+                <vector android:width="80dp" android:height="30dp" android:viewportWidth="80" android:viewportHeight="30">
+                    <path android:fillColor="#4A148C" android:pathData="M5,0 L75,0 L80,15 L75,30 L5,30 L0,15 Z" />
+                </vector>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <vector android:width="80dp" android:height="30dp" android:viewportWidth="80" android:viewportHeight="30">
+                    <path android:fillColor="#9C27B0" android:pathData="M5,0 L75,0 L80,15 L75,30 L5,30 L0,15 Z" />
+                </vector>
+            </item>
+            <item android:bottom="4dp">
+                <vector android:width="80dp" android:height="30dp" android:viewportWidth="80" android:viewportHeight="30">
+                    <path android:fillColor="#1A0A21" android:pathData="M5,0 L75,0 L80,15 L75,30 L5,30 L0,15 Z" />
+                </vector>
+            </item>
+        </layer-list>
+    </item>
+</selector>

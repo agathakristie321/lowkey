@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#121212"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DEVELOPER PAGE"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"
+        android:shadowColor="#00FF00"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="1"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="[ GAME INFO ]"
+        android:textColor="#FFEB3B"
+        android:textSize="14sp"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SnakeWise: Global &amp; Private Battle"
+        android:textColor="#00FF00"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="[ THE TEAM ]"
+        android:textColor="#FFEB3B"
+        android:textSize="14sp"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Marla Jamina Tablin\nAgatha Kristie De La Cerna"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="24dp"/>
+
+    <View
+        android:layout_width="100dp"
+        android:layout_height="2dp"
+        android:background="#33FFFFFF"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PROGRAM: BS ELECTRONICS ENGINEERING\nCOURSE: MOBILE APP DEVELOPMENT\nCOLLEGE OF ENGINEERING AND ARCHITECTURE"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:fontFamily="monospace"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="40dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnBackFromDev"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="&lt; BACK"
+        android:background="@drawable/pixel_button_red"
+        android:textColor="#FFFFFF"
+        android:paddingHorizontal="50dp"
+        android:fontFamily="monospace"/>
+
+</LinearLayout>

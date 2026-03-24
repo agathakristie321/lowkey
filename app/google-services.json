@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70546967253",
+    "project_id": "snakewise-75172",
+    "storage_bucket": "snakewise-75172.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70546967253:android:2d6f0abadb74d63387305c",
+        "android_client_info": {
+          "package_name": "com.example.snakewise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXu29DCCnfLAukiBDaF4JIZHHhw-JymtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

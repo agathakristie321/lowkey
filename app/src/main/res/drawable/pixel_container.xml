@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Inner Shadow/Glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#000000" />
+            <stroke
+                android:width="6dp"
+                android:color="#4DFF00FF" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+    <!-- Main Neon Border -->
+    <item android:padding="2dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="3dp"
+                android:color="#FF00FF" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+
+    <!-- Inner White Highlight -->
+    <item android:padding="4dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="1dp"
+                android:color="#80FFFFFF" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</layer-list>

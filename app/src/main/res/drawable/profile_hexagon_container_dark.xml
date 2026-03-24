@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bottom Shadow (Darkest) -->
+    <item android:top="4dp">
+        <vector android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+            <path android:fillColor="#000000" android:pathData="M25,5 L75,5 L95,50 L75,95 L25,95 L5,50 Z" />
+        </vector>
+    </item>
+
+    <!-- Middle Border/Bevel -->
+    <item android:top="2dp" android:bottom="2dp">
+        <vector android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+            <path android:fillColor="#111111" android:pathData="M25,5 L75,5 L95,50 L75,95 L25,95 L5,50 Z" />
+        </vector>
+    </item>
+
+    <!-- Main Body Surface (Darker grey) -->
+    <item android:bottom="6dp">
+        <vector android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+            <path android:fillColor="#333333" android:pathData="M25,5 L75,5 L95,50 L75,95 L25,95 L5,50 Z" />
+        </vector>
+    </item>
+
+    <!-- Top Highlight (Glint) -->
+    <item android:bottom="50dp" android:left="10dp" android:right="10dp" android:top="8dp">
+        <vector android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+            <path android:fillColor="#555555" android:pathData="M25,5 L75,5 L88,35 L75,65 L25,65 L12,35 Z" />
+        </vector>
+    </item>
+</layer-list>

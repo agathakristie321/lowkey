@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_activity_background"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvHowToTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/pixel"
+        android:text="HOW TO PLAY"
+        android:textColor="#FFEB3B"
+        android:textSize="28sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@+id/btnBackFromHowTo"
+        app:layout_constraintTop_toBottomOf="@id/tvHowToTitle">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/dialog_frame_purple"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pixel"
+                android:lineSpacingExtra="8dp"
+                android:text="1. MOVEMENT:\nUse the Up, Down, Left, and Right buttons to navigate the snake.\n\n2. GOAL:\nEat fruit to earn points and grow. Each fruit triggers a quiz!\n\n3. QUIZ:\nAnswer correctly to earn 10 points. Wrong answers cost 1 life.\n\n4. BOUNDARIES:\nHitting walls will cost 1 life and reset your position.\n\n5. TIME LIMIT:\nYou have 5 minutes to get the highest score possible.\n\n6. MULTIPLAYER:\nJoin rooms using a code. In rooms, the game starts once everyone is ready."
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnBackFromHowTo"
+        android:layout_width="200dp"
+        android:layout_height="65dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/pixel_red_hexagon"
+        android:fontFamily="@font/pixel"
+        android:text="BACK"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

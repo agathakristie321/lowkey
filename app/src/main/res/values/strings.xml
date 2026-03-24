@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SnakeWise</string>
+    <string name="btn_developer">DEVELOPER</string>
+    <string name="login_underlined"><u>LOGIN</u></string>
+    <string name="register_underlined"><u>REGISTER</u></string>
+    <!-- Actual Web Client ID from google-services.json -->
+    <string name="default_web_client_id">70546967253-2d6f0abadb74d63387305c.apps.googleusercontent.com</string>
+</resources>

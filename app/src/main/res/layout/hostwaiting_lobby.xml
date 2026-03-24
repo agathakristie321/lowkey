@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_activity_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pixel"
+            android:text="HOSTING ROOM"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvDisplayRoomCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="monospace"
+            android:text="0000"
+            android:textColor="#FFEB3B"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/playerListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/dialog_frame_purple"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtPlayerCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pixel"
+                android:text="0/4"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/txtWaitingStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="12dp"
+                android:fontFamily="@font/pixel"
+                android:text="YOU ARE THE HOST"
+                android:textColor="#BDBDBD"
+                android:textSize="12sp"
+                android:visibility="visible" />
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="8dp">
+                <LinearLayout
+                    android:id="@+id/containerPlayerList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </ScrollView>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/pixel"
+            android:text="CHOOSE YOUR COLOR"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:id="@+id/colorRed" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="6dp" android:background="@drawable/color_circle_red" android:clickable="true" android:focusable="true" />
+                    <ImageView android:id="@+id/takenRed" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/ic_menu_close_clear_cancel" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Taken" />
+                    <ImageView android:id="@+id/checkRed" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/checkbox_on_background" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Selected" />
+                </FrameLayout>
+
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:id="@+id/colorGreen" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="6dp" android:background="@drawable/color_circle_green" android:clickable="true" android:focusable="true" />
+                    <ImageView android:id="@+id/takenGreen" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/ic_menu_close_clear_cancel" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Taken" />
+                    <ImageView android:id="@+id/checkGreen" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/checkbox_on_background" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Selected" />
+                </FrameLayout>
+
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:id="@+id/colorOrange" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="6dp" android:background="@drawable/color_circle_orange" android:clickable="true" android:focusable="true" />
+                    <ImageView android:id="@+id/takenOrange" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/ic_menu_close_clear_cancel" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Taken" />
+                    <ImageView android:id="@+id/checkOrange" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/checkbox_on_background" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Selected" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:id="@+id/colorYellow" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="6dp" android:background="@drawable/color_circle_yellow" android:clickable="true" android:focusable="true" />
+                    <ImageView android:id="@+id/takenYellow" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/ic_menu_close_clear_cancel" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Taken" />
+                    <ImageView android:id="@+id/checkYellow" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/checkbox_on_background" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Selected" />
+                </FrameLayout>
+
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:id="@+id/colorCyan" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="6dp" android:background="@drawable/color_circle_cyan" android:clickable="true" android:focusable="true" />
+                    <ImageView android:id="@+id/takenCyan" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/ic_menu_close_clear_cancel" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Taken" />
+                    <ImageView android:id="@+id/checkCyan" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/checkbox_on_background" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Selected" />
+                </FrameLayout>
+
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:id="@+id/colorPink" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="6dp" android:background="@drawable/color_circle_pink" android:clickable="true" android:focusable="true" />
+                    <ImageView android:id="@+id/takenPink" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/ic_menu_close_clear_cancel" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Taken" />
+                    <ImageView android:id="@+id/checkPink" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:src="@android:drawable/checkbox_on_background" android:visibility="gone" app:tint="#B3000000" android:contentDescription="Selected" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnStartGame"
+            android:layout_width="280dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/pixel_green_hexagon"
+            android:fontFamily="@font/pixel"
+            android:text="START GAME"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvLeaveRoom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/pixel"
+            android:text="CLOSE ROOM"
+            android:textColor="#F48FB1"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

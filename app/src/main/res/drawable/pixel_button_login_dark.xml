@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed State -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <!-- Shadow/Outline -->
+            <item>
+                <vector android:width="200dp" android:height="50dp" android:viewportWidth="100" android:viewportHeight="25">
+                    <path android:fillColor="#000000" android:pathData="M8,1 L92,1 L99,13 L92,25 L8,25 L1,13 Z" />
+                </vector>
+            </item>
+            <!-- Main Surface (shifted down for press effect) -->
+            <item android:top="2dp">
+                <vector android:width="200dp" android:height="50dp" android:viewportWidth="100" android:viewportHeight="25">
+                    <path android:fillColor="#1A1A1A" android:pathData="M8,1 L92,1 L99,13 L92,25 L8,25 L1,13 Z" />
+                </vector>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Normal State -->
+    <item>
+        <layer-list>
+            <!-- Bottom Shadow (Darkest) -->
+            <item android:top="4dp">
+                <vector android:width="200dp" android:height="50dp" android:viewportWidth="100" android:viewportHeight="25">
+                    <path android:fillColor="#000000" android:pathData="M8,1 L92,1 L99,13 L92,25 L8,25 L1,13 Z" />
+                </vector>
+            </item>
+
+            <!-- Middle Border/Bevel -->
+            <item android:top="2dp" android:bottom="2dp">
+                <vector android:width="200dp" android:height="50dp" android:viewportWidth="100" android:viewportHeight="25">
+                    <path android:fillColor="#111111" android:pathData="M8,1 L92,1 L99,13 L92,25 L8,25 L1,13 Z" />
+                </vector>
+            </item>
+
+            <!-- Main Body Surface -->
+            <item android:bottom="6dp">
+                <vector android:width="200dp" android:height="50dp" android:viewportWidth="100" android:viewportHeight="25">
+                    <path android:fillColor="#333333" android:pathData="M8,1 L92,1 L99,13 L92,25 L8,25 L1,13 Z" />
+                </vector>
+            </item>
+
+            <!-- Top Highlight -->
+            <item android:bottom="18dp" android:left="10dp" android:right="10dp" android:top="2dp">
+                <vector android:width="200dp" android:height="50dp" android:viewportWidth="100" android:viewportHeight="25">
+                    <path android:fillColor="#555555" android:pathData="M8,1 L92,1 L97,8 L92,15 L8,15 L3,8 Z" />
+                </vector>
+            </item>
+        </layer-list>
+    </item>
+</selector>

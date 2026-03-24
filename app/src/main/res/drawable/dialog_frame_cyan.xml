@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Cyan Glow -->
+    <item>
+        <shape>
+            <solid android:color="#00BCD4"/>
+            <path android:pathData="M15,0 L85,0 L100,15 L100,85 L85,100 L15,100 L0,85 L0,15 Z" />
+        </shape>
+    </item>
+    <!-- Dark Inner Body -->
+    <item android:bottom="2dp" android:left="2dp" android:right="2dp" android:top="2dp">
+        <shape>
+            <solid android:color="#0A1921"/>
+            <path android:pathData="M15,0 L85,0 L100,15 L100,85 L85,100 L15,100 L0,85 L0,15 Z" />
+        </shape>
+    </item>
+</layer-list>
